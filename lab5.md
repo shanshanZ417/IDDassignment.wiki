@@ -11,9 +11,8 @@ From 0-1023
 **a. Describe the voltage change over the sensing range of the sensor. A sketch of voltage vs. distance would work also. Does it match up with what you expect from the datasheet?**   
 Based on the data sheet, the analog output voltage of IR distance sensor should range from 0 to 3.2v within 10cm and then decrease along the distance changes. From our observation, the number start from 100 to 900(0 to 5v) within 10cm and then decrease along the distance changes. The peak value is different from the data sheet. But the trend does match up with the given data sheet.
 ### 2. Accelerometer
-**a. Include your accelerometer read-out code in your write-up.**
-
-
+**a. Include your accelerometer read-out code in your write-up.**  
+[Code here.](https://github.com/shanshanZ417/IDDassignment/blob/master/accelerometer.ino)
 
 ***
 
