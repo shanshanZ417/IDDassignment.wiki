@@ -1,4 +1,6 @@
 # Lab #5
+Shanshan Zhang(sz438)  
+Collaborated with: Lannie Miao(ym232) Yating Zhan(yz2237) & Betty Chou(fc332)
 ## Part A. Writing to the Serial Monitor
 **a. Based on the readings from the serial monitor, what is the range of the analog values being read?**  
 From 0-1023  
