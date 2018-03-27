@@ -1,4 +1,4 @@
-# Lab #4 MAKE A DIGITAL TIMER!  
+# MAKE A DIGITAL TIMER!  
 Shanshan Zhang(sz438)
 
 ## Part A. Revisiting Blink
