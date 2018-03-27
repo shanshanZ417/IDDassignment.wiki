@@ -26,9 +26,9 @@ Height and width of the screen(webpages). In client code. Since only client know
 When the x or y position make changes.  
 
 **6. Include a copy of the Arduino code, and a copy of your Server and client side code.**  
-Arduino code.  
-Server code.  
-Client code.
+[Arduino code.](https://github.com/shanshanZ417/etch-a-sketch/blob/master/sensorCode/sensorCode.ino)   
+[Server code.](https://github.com/shanshanZ417/etch-a-sketch/blob/master/server.js)  
+[Client code.](https://github.com/shanshanZ417/etch-a-sketch/blob/master/public/client.js)  
 
 ## Part C. Make it yours  
 **Description**  
