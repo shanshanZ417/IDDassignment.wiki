@@ -1,4 +1,6 @@
-# Lab #6 Make an Etch-a-Sketch! 
+# Lab #6 Make an Etch-a-Sketch!   
+Shanshan Zhang(sz438)  
+Collaborated with: Yating Zhan(yz2237) & Lannie Miao(ym232)  
 ## Part A. Node Canvas 
 **1. Where in this code does the drawing occur?**  
 In client.js file. In "socket.on('new-pos', function(newPosition)" section, the drawing occur within the container. 
