@@ -1,4 +1,4 @@
-# Lab #5
+# Lab #5 Data logging with Rpi and Arduino
 Shanshan Zhang(sz438)  
 Collaborated with: Lannie Miao(ym232) Yating Zhan(yz2237) & Betty Chou(fc332)
 ## Part A. Writing to the Serial Monitor
@@ -25,7 +25,6 @@ Based on the data sheet, the analog output voltage of IR distance sensor should 
 ### 4. Create your data logger!
 **a. Use the lab camera or your own camera/cell phone to record and upload a short demo video of your logger in action.**  
 https://www.youtube.com/watch?v=W4r0hmkwzEA&feature=youtu.be
-
 
 
 
