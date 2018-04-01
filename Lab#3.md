@@ -1,0 +1,1 @@
+[Please find photo here.](https://github.com/shanshanZ417/IDDassignment/blob/master/Lab%20%233-sz438.JPG)
